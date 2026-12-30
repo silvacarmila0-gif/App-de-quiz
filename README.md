@@ -8,7 +8,7 @@ O workflow `.github/workflows/pages.yml` publica automaticamente o conteúdo de 
 
 https://silvacarmila0-gif.github.io/App-de-quiz/
 
-Para ativar a primeira publicação, habilite GitHub Pages em **Settings → Pages → Build and deployment → Source: GitHub Actions**. Acompanhe a publicação na aba **Actions**.
+A primeira execução configura o GitHub Pages. Acompanhe a publicação e o endereço final na aba **Actions**.
 
 ## Executar localmente
 
